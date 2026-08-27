@@ -1,0 +1,7 @@
+export const registrarConsulta = (req, res, next) => {
+  const fecha = new Date().toISOString();
+
+  console.log(`[${fecha}] ${req.method} ${req.originalUrl}`);
+
+  next();
+};
